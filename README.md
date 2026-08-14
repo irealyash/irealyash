@@ -16,11 +16,11 @@ I am a Computer Science undergraduate at the University of British Columbia with
 
 ### Technical Stack
 
-*   **Languages**: JavaScript, TypeScript, SQL, HTML5/CSS3.
-*   **Frameworks & Libraries**: React, Next.js, Node.js, Express.js, Tailwind CSS, Vite, and Redux Toolkit.
-*   **Databases**: PostgreSQL, MongoDB, Prisma ORM.
-*   **APIs & Integrations**: Google Gemini API, Stripe API, Socket.io, Chrome Extension APIs (Manifest V3).
-*   **Tools**: Git/GitHub, Zod, NextAuth.js, Clerk, JWT.
+*   **Languages**: TypeScript, JavaScript, Java, SQL, HTML5/CSS3
+*   **Frameworks**: React, Node.js, Next.js, Express.js, Redux, Tailwind CSS, Shadcn/UI
+*   **Databases**: PostgreSQL (SQL), MongoDB (NoSQL), Redis, Prisma ORM
+*   **APIs & Integrations**: Google Gemini API, RESTful APIs, Chrome Extension APIs (Manifest V3) 
+*   **Tools**: Git/GitHub, Docker, Postman, Zod, NextAuth.js, Socket.io
 
 ### Current Focus
 Currently refining AI agent architectures and deepening my understanding of algorithmic optimization for high-performance systems.
